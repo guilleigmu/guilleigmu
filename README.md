@@ -1,16 +1,20 @@
-## Hi there 👋
+# 👋 Hi, I'm Guille Iglesias
 
-<!--
-**guilleigmu/guilleigmu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Tech leader focused on applied Artificial Intelligence.  
+I build solutions that turn complex problems into clear, scalable systems.
 
-Here are some ideas to get you started:
+### 🧠 Current interests (full AI)
+- Intelligent agents and production-ready LLMs  
+- Conversational interfaces (voice & text)  
+- Automation, workflows and AI copilots  
+- Evaluation and continuous improvement of models
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack  
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white&style=flat)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=node.js&logoColor=white&style=flat)
+![Nuxt](https://img.shields.io/badge/-Nuxt-00DC82?logo=nuxt.js&logoColor=white&style=flat)
+![Next.js](https://img.shields.io/badge/-Next.js-000000?logo=next.js&logoColor=white&style=flat)
+![Supabase](https://img.shields.io/badge/-Supabase-3ECF8E?logo=supabase&logoColor=white&style=flat)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=flat)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white&style=flat)
+![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2088FF?logo=github-actions&logoColor=white&style=flat)
