@@ -1,13 +1,14 @@
 # 👋 Hi, I'm Guille Iglesias
 
-Tech leader focused on applied Artificial Intelligence.  
+Tech enthusiast focused on product development and applied AI.  
 I build solutions that turn complex problems into clear, scalable systems.
+From idea to production.
 
 ### 🧠 Current interests (full AI)
-- Intelligent agents and production-ready LLMs  
-- Conversational interfaces (voice & text)  
-- Automation, workflows and AI copilots  
-- Evaluation and continuous improvement of models
+- AI agents, orquestration, RAG and production-ready llm based systems.  
+- Conversational interfaces (voice & text).
+- Automation and workflows.
+- Evaluation and continuous improvement of models.
 
 ### 🛠️ Tech Stack  
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white&style=flat)
